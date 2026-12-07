@@ -1,15 +1,16 @@
 # Dataset Analysis: Outliers, VIF, Statistics, and Correlations
 
-This repository contains a set of interactive Jupyter notebooks (`.ipynb`) in Python for preliminary statistical analysis of three datasets (No. 1, No. 2, No. 3) with different numbers of features (10, 11, 12, 17).
+This repository contains a set of interactive Jupyter notebooks (`.ipynb`) in Python for preliminary statistical analysis and evaluation of three datasets (No. 1, No. 2, No. 3) with different numbers of features (10, 11, 12, 17).
 
 All notebooks are prepared to run in **Google Colab** (or locally in Jupyter).
 
-For each dataset, the following is performed:
+The following is performed for the datasets:
 
 - 📊 **Outlier calculation and visualization** (Outlier analysis)
 - 📈 **VIF calculation** (Variance Inflation Factor) to assess multicollinearity
 - 🧮 **Calculation of statistical measures and significance** (Statistical significance)
 - 🔗 **Calculation and construction of a correlation matrix**
+- 🤖 **Evaluation of datasets after feature space transformation using machine learning methods** (Evaluation after feature space transformation using ML)
 
 All notebooks use the **scikit-learn** library (`sklearn`).
 
@@ -33,6 +34,7 @@ Files are grouped by **dataset number** and **analysis type**.
 | File | Description |
 |------|-------------|
 | `Correlation_matrix_2_dataset_10_features.ipynb` | Correlation matrix |
+| `Evaluation_transforming_2_dataset_10_features_using_ML.ipynb` | Evaluation after feature space transformation using ML |
 | `Statistical_significance_2_dataset_10_features.ipynb` | Statistical significance |
 | `VIF_2_dataset_10_features.ipynb` | VIF calculation |
 
@@ -41,6 +43,7 @@ Files are grouped by **dataset number** and **analysis type**.
 | File | Description |
 |------|-------------|
 | `Correlation_matrix_2_dataset_12_features.ipynb` | Correlation matrix |
+| `Evaluation_transforming_2_dataset_12_features_using_ML.ipynb` | Evaluation after feature space transformation using ML |
 | `Outlier_analysis_2_dataset_12_features.ipynb` | Outlier analysis |
 | `Statistical_significance_2_dataset_12_features.ipynb` | Statistical significance |
 | `VIF_2_dataset_12_features.ipynb` | VIF calculation |
@@ -57,6 +60,7 @@ Files are grouped by **dataset number** and **analysis type**.
 
 | File | Description |
 |------|-------------|
+| `Evaluation_transforming_3_dataset_12_features_using_ML.ipynb` | Evaluation after feature space transformation using ML |
 | `VIF_3_dataset_12_features.ipynb` | VIF calculation |
 
 ### Dataset No. 3 — 17 features
@@ -64,6 +68,7 @@ Files are grouped by **dataset number** and **analysis type**.
 | File | Description |
 |------|-------------|
 | `Correlation_matrix_3_dataset_17_features.ipynb` | Correlation matrix |
+| `Evaluation_transforming_3_dataset_17_features_using_ML.ipynb` | Evaluation after feature space transformation using ML |
 | `Outlier_analysis_3_dataset_17_features.ipynb` | Outlier analysis |
 | `Statistical_significance_3_dataset_17_features.ipynb` | Statistical significance |
 | `VIF_3_dataset_17_features.ipynb` | VIF calculation |
@@ -95,6 +100,13 @@ Files are grouped by **dataset number** and **analysis type**.
 - Calculation of the correlation matrix (Pearson / Spearman).
 - Construction of a heatmap using `matplotlib` / `seaborn`.
 - Identification of strongly correlated feature pairs.
+
+### 5. Evaluation after feature space transformation using ML
+
+- Applying machine learning methods to transform the feature space (e.g., PCA, feature selection, embedding methods, etc.).
+- Evaluating the quality and informativeness of the dataset **after** feature transformation.
+- Comparing metrics and results between the original and transformed datasets.
+- Drawing conclusions on the feasibility of applying feature space transformation.
 
 ---
 
@@ -147,11 +159,12 @@ The notebooks assume the presence of source data files (e.g., `.csv` or `.xlsx`)
 ## 📌 Notes
 
 - Each notebook is **standalone** — it can be run independently of the others.
-- File names reflect the **dataset number** and **number of features** (e.g., `VIF_3_dataset_17_features` — VIF calculation for dataset No. 3 with 17 features).
+- File names reflect the **dataset number**, **analysis type**, and **number of features** (e.g., `VIF_3_dataset_17_features` — VIF calculation for dataset No. 3 with 17 features; `Evaluation_transforming_2_dataset_10_features_using_ML` — evaluation of feature space transformation using ML for dataset No. 2 with 10 features).
 - For datasets No. 2 and No. 3, variants with different numbers of features are available (10/12 and 11/12/17 respectively), allowing comparison of results under different feature space configurations.
+- Notebooks named `Evaluation_transforming_*_using_ML` are available only for configurations where feature space transformation was applied.
 
 ---
 
 ## 📄 License
 
-The project is distributed for educational/research purposes
+The project is distributed for educational/research purposes.
